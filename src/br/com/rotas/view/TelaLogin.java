@@ -49,7 +49,7 @@ public class TelaLogin extends JFrame {
         add(txtSenha);
 
         // Botão Entrar
-        JButton btnEntrar= new JButton("Entrar");
+        JButton btnEntra= new JButton("Entrar");
         btnEntrar.setBounds(150, 360, 100, 40);
         btnEntrar.setBackground(new Color(33, 37, 41)); // Preto/Cinza escuro
         btnEntrar.setForeground(Color.WHITE);
