@@ -22,7 +22,7 @@
 
 \*\*Time de Desenvolvedores:\*\*
 
-\*   Gabriel \[Seu Sobrenome]
+\*   Gabriel Franco Ramos\
 
 
 
